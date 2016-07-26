@@ -9,6 +9,10 @@ Links have a notable role in how our ranking in search results. While Markdown i
 ```
 <a href="http://www.link.com/" title="link anchor text">Link Anchor Text</a> 
 ```
+Things to avoid: 
++ Using the words "click here" for the anchor link text - use a phase that describes where the link goes. 
++ Having a long (more than 9 words) anchor link text
+
 
 Things to think about for screen readers: 
 + Most screen readers [say "link" before the link](http://webaim.org/techniques/hypertext/#screen_readers), so there's not need to add that language in the link itself. 
